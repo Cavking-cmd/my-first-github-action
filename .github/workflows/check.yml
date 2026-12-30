@@ -1,0 +1,13 @@
+name : My first automatic check
+
+on: [push]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download my project files
+        uses: actions/checkout@v4
+
+      -name : Read my greeting
+    run: cat hello.txt
