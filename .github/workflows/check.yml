@@ -9,5 +9,5 @@ jobs:
       - name: Download my project files
         uses: actions/checkout@v4
 
-      -name : Read my greeting
-    run: cat hello.txt
+      - name : Read my greeting
+        run: cat hello.txt
